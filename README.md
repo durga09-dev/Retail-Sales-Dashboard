@@ -70,7 +70,7 @@ This project analyzes retail sales data using Power BI to identify sales trends,
 
 
 
-dashboard\_screenshot.png
+[dashboard\_screenshot.png](https://github.com/durga09-dev/Retail-Sales-Dashboard/blob/main/dashboard_screenshot.png)
 
 
 
